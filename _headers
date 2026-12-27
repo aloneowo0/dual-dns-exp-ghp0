@@ -1,0 +1,5 @@
+/*.bin
+  Cache-Control: public, max-age=86400, immutable
+  Content-Type: application/octet-stream
+/meta.json
+  Cache-Control: public, max-age=86400

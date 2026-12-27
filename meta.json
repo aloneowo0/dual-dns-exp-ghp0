@@ -1,0 +1,17 @@
+{
+  "seed": "dual-dns-20261227",
+  "payloads": {
+    "p-1k.bin": {
+      "bytes": 1024,
+      "sha256": "bd7502ec4a81970b9bf55c6f7aee64d8e9191e17e5b25a13004534d67294d1fe"
+    },
+    "p-256k.bin": {
+      "bytes": 262144,
+      "sha256": "0eff4e2aef4702295c29a957fc670cae9325c0bc8ecebd527c3b052f61007699"
+    },
+    "p-1m.bin": {
+      "bytes": 1048576,
+      "sha256": "b679fa4e4371962ad175f5e8c5728e877c41540e913add528b643a555a4809da"
+    }
+  }
+}
